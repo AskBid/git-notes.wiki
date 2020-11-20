@@ -1,4 +1,4 @@
-### [Submodule](https://www .youtube.com/watch?v=ZYq3NJnO08U)
+### [Submodule](https://www.youtube.com/watch?v=ZYq3NJnO08U)
 
 ```terminal
 $ mkdir main
@@ -26,5 +26,10 @@ Keep in mind that the repos are separated, so if you commit to sub it won't be a
 
 to add the GitHub once the repo is created:
 ```
+$ git remote add origin git@github.com:AskBid/main.git
+$ git push origin master
 
+$ cd backend
+$ git remote add origin git@github.com:AskBid/backend.git
+$ git push origin master
 ```
