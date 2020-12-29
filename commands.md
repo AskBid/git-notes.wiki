@@ -1,4 +1,13 @@
-or checking complete changes between past commits:
+Undo Last Git Commit with reset
+```
+git reset --soft HEAD~1
+git reset --hard HEAD~1
+git reset --hard 4a155e5
+```
+
+***
+
+for checking complete changes between past commits:
 ```
   git diff <commit_Id_1> <commit_Id_2>
 ```
