@@ -1,3 +1,10 @@
+Unstage a file
+```
+git reset HEAD -- Rakefile
+```
+
+***
+
 Undo Last Git Commit with reset
 ```
 git reset --soft HEAD~1
